@@ -99,4 +99,4 @@ logger.post_warning( "Oops, I did it again!" )
 print( "Total warnings: " .. logger.get_statistics( ).warning_count )
 ```
 
-In all three cases above, if the helper definition is not found within the local repository, then it will be downloaded and installed to the local repository on-the-fly. However, if it is no longer required nor included by any mod or listed within the dependency tree of another helper definition, then it will be uninstalled from the local repository automatically during server startup. No modification to depends.txt or mod.conf is necessary.
+In all three cases above, if the helper definition is not found within the local repository, then it will be downloaded and installed to the local repository on-the-fly. However, if it is no longer required nor included by any mod or listed within the dependency tree of another helper definition, then it will be uninstalled from the local repository automatically during server startup.
