@@ -2,7 +2,7 @@ Modularity is extremely important when it comes to maintaining large scale code-
 
 This is where Pluggable Helpers comes into the picture.
 
-> "The core philosophy of Pluggable Helpers is to empower the community to create an evolving game-development API through the use of a jointly maintained public repository of helper functions and classes that can be downloaded and installed on-the-fly with no intervention required by the end-user."
+> "The core philosophy of Pluggable Helpers is to empower the community to create an evolving game-development API through the use of a jointly maintained public repository of helper functions that can be downloaded and installed on-the-fly with no intervention required by the end-user."
 
 Although the Pluggable Helpers mod has no dependencies in and of itself, it does need to perform occasional HTTPS requests. Therefore, it must be added to the list of `secure_http_mods` in minetest.conf.
 
