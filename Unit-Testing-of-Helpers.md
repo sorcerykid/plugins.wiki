@@ -16,4 +16,4 @@ end
 
 Once this helper is ready for unit-testing, it can be saved to `./devtest/mods/plugins/source/math.clamp`.
 
-_Important: Be certain to require or include any test helpers in at least one mod (or else list them as dependencies) before launching Minetest, otherwise they will deleted from "source" subdirectory during startup._
+_Important: Be certain to require or include any test helpers in at least one mod (or else list them as dependencies) before launching Minetest, otherwise they will deleted during startup._
