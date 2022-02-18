@@ -59,7 +59,7 @@ A helper module is a persistent class that is instantiated only once at server s
 
 A helper module must be named in snake_case notation, similar to that of Minetest mods. Only lowercase letters, numerals, and underscores are permitted.
 
-Here is an example helper module called "DebugLog" that provides several methods for posting messages to the Minetest debug log, including statistics of how many warnings were posted.
+Here is an example helper module called "debug_log" that provides several methods for posting messages to the Minetest debug log, including statistics of how many warnings and actions were posted.
 
 ```
 author = "sorcerykid"
@@ -90,7 +90,7 @@ end
 Placing this code into a mod and running Minetest will print "Total warnings: 2" to the console:
 
 ```
-local logger = plugins.include "DebugLog"
+local logger = plugins.include( "debug_log" )
 
 logger.post_warning( "You made a boo boo!" )
 logger.post_action( "We're doing something now" ) 
@@ -99,4 +99,4 @@ logger.post_warning( "Oops, I did it again!" )
 print( "Total warnings: " .. logger.get_statistics( ).warning_count )
 ```
 
-In all three cases above, if the helper definition is not found within the local repository, then it will be downloaded and installed to the local repository automatically. However, if it is no longer required nor included by any mod or listed within the dependency tree of another helper definition, then it will be uninstalled from the local repository during server startup. No modification to depends.txt or mod.conf is necessary.
+In all three cases above, if the helper definition is not found within the local repository, then it will be downloaded and installed to the local repository on-the-fly. However, if it is no longer required nor included by any mod or listed within the dependency tree of another helper definition, then it will be uninstalled from the local repository automatically during server startup. No modification to depends.txt or mod.conf is necessary.
