@@ -1,0 +1,5 @@
+In the short-term, I would really like to bring on-board a team of trusted community members to assist with the review of new submissions. Obviously, Rubenwardy, as the maintainer of the ContentDB itself, and the participation of other core developers and active contributors would be most welcome and encouraged for this project to be successful.
+
+Eventually, it may be worth migrating the remote repository and the submission server to a subdomain on minetest.net, at least if it becomes popular enough. That would not only make it more official but also ensure that it truly is a community endeavor. Of course this need not happen for the interim. I am more than happy to maintain the repository on a volunteer basis in much the same way as sofar hosts the [Public Remote Media Server Project](https://forum.minetest.net/viewtopic.php?f=14&t=18951) independent of Minetest.
+
+Right now I am also working on bringing a Wiki online, so that all approved helper functions can be easily documented. It will be located at https://plugins.mytuner.net/wiki/ when ready.
